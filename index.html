@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Popotes de pasta</title>
+<meta name="claude:search" content="Página de pedidos de popotes de pasta para restaurantes, bares, cafés y hoteles en México. El negocio arma su pedido por cantidad, tamaño, frecuencia y marca, y lo envía o copia para pedir cotización. Fondo amarillo sémola, ilustración de un vaso con popotes de pasta, estilo de sitio de producto B2B.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4c62a,#1a1508);--ink:light-dark(#1b1608,#f7e7b0);--soft:light-dark(#fff7dc,#251e0c);--card:light-dark(#fffdf4,#2b230e);--line:light-dark(#1b160833,#f7e7b033);--pink:light-dark(#d4006f,#ff4fa3);--green:light-dark(#0f4d34,#7fd3a8);--muted:light-dark(#4b4127,#cbbb8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Arial Black",sans-serif;line-height:1.05;margin:0 0 .5em;font-weight:800}
+h1{font-size:clamp(34px,5.2vw,56px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:19px;line-height:1.2;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.mark{font-family:Unbounded,sans-serif;font-weight:800;font-size:17px;text-decoration:none;display:flex;gap:10px;align-items:center}
+.mark svg{width:30px;height:30px}
+nav .links{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;font-weight:600}
+nav .links a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font:700 16px "Inter Tight",sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.pink{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,label.opt:has(input:focus-visible){outline:3px solid var(--pink);outline-offset:2px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .lead{font-size:clamp(17px,1.6vw,20px)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.badge{display:inline-block;background:var(--ink);color:var(--bg);font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:18px;font-size:15px}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.art{max-width:440px;margin-inline:auto;order:-1}}
+.why{background:var(--ink);color:var(--bg)}
+.why .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:10px}
+.why .big{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(40px,5vw,64px);line-height:1;color:var(--bg);display:block;margin-bottom:10px}
+.why .big em{font-style:normal;color:var(--pink)}
+.why p{color:light-dark(#f7e7b0,#1b1608)}
+.why small{opacity:.75;font-size:13px}
+@media(max-width:760px){.why .grid{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:22px}
+.step b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--pink);color:#fff;font-family:Unbounded,sans-serif;margin-bottom:12px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.prod{background:var(--soft)}
+.prod .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:820px){.prod .wrap{grid-template-columns:1fr}}
+.specs{width:100%;border-collapse:collapse;font-size:16px}
+.specs td{padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.specs td:first-child{font-weight:700;width:42%;padding-right:12px}
+.warn{background:var(--card);border-left:6px solid var(--pink);padding:14px 16px;border-radius:0 12px 12px 0;margin-top:18px;font-size:15.5px}
+.sizes{display:flex;gap:26px;align-items:flex-end;margin:6px 0 18px;flex-wrap:wrap}
+.sizes figure{margin:0;text-align:center;font-weight:700}
+.sizes svg{display:block;margin-inline:auto}
+.order .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:900px){.order .wrap{grid-template-columns:1fr}}
+form{background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:clamp(18px,3vw,30px)}
+fieldset{border:0;padding:0;margin:0 0 20px}
+legend,.lab{font-weight:700;margin-bottom:8px;display:block;padding:0}
+input[type=text],input[type=number],select,textarea{width:100%;font:16px "Inter Tight",sans-serif;min-height:48px;padding:10px 14px;border:2px solid var(--ink);border-radius:12px;background:var(--soft);color:var(--ink)}
+textarea{min-height:190px;resize:vertical;line-height:1.45}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-bottom:20px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+label.opt{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:999px;cursor:pointer;font-weight:600;background:var(--soft)}
+label.opt input{position:absolute;opacity:0;pointer-events:none}
+label.opt:has(input:checked){background:var(--ink);color:var(--bg)}
+.hint{font-size:14px;color:var(--muted);margin-top:6px}
+.calc{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:15px}
+.calc input{width:110px;min-height:44px}
+.summary{position:sticky;top:84px;background:var(--ink);color:var(--bg);border-radius:22px;padding:clamp(18px,3vw,28px)}
+.summary h3{color:var(--bg)}
+.summary textarea{background:light-dark(#2b230e,#fff7dc);color:light-dark(#f7e7b0,#1b1608);border-color:transparent}
+.summary .btns{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.summary .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.summary .btn.pink{background:var(--pink);border-color:var(--pink);color:#fff}
+.note{font-size:14px;margin-top:10px;min-height:1.4em}
+.contact{font-size:15px;margin-top:12px;opacity:.85}
+@media(max-width:900px){.summary{position:static}}
+.faq details{border-bottom:2px solid var(--ink);padding:16px 0}
+.faq summary{font-weight:700;font-size:18px;cursor:pointer;min-height:32px}
+.faq details p{margin:10px 0 0}
+footer{background:var(--ink);color:var(--bg);font-size:15px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mark" href="#inicio"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="12" y="1" width="6" height="28" rx="3" fill="var(--ink)"/><rect x="13.6" y="1" width="1.6" height="28" fill="var(--bg)" opacity=".5"/></svg>Popotes de pasta</a>
+  <div class="links"><a href="#producto">Producto</a><a href="#como">Cómo funciona</a><a href="#pedido">Pedir</a></div>
+</div></nav>
+
+<header class="band hero" id="inicio"><div class="wrap">
+  <div>
+    <span class="badge">Hecho en México · para negocios</span>
+    <h1>Popotes de pasta para tu restaurante, bar o café.</h1>
+    <p class="lead">Un popote de trigo duro y agua que no es plástico, aguanta bebidas frías y termina en la composta. Pide por cantidad, una sola vez o cada mes, y si quieres, con el nombre de tu negocio.</p>
+    <div class="ctas"><a class="btn pink" href="#pedido">Arma tu pedido</a><a class="btn alt" href="#producto">Ver el producto</a></div>
+  </div>
+  <div class="art">
+    <svg viewBox="0 0 440 460" role="img" aria-label="Vaso de agua de jamaica con hielo, rodaja de limón y dos popotes de pasta">
+      <defs>
+        <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8287f"/><stop offset="1" stop-color="#8e0f45"/></linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset=".25" stop-color="#ffffff" stop-opacity=".12"/><stop offset="1" stop-color="#ffffff" stop-opacity=".35"/></linearGradient>
+        <linearGradient id="straw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f9dc7a"/><stop offset=".55" stop-color="#e9b73d"/><stop offset="1" stop-color="#c99322"/></linearGradient>
+        <clipPath id="cup"><path d="M108 150 L332 150 L306 418 Q304 432 290 432 L150 432 Q136 432 134 418 Z"/></clipPath>
+      </defs>
+      <circle cx="220" cy="250" r="200" fill="var(--soft)" opacity=".55"/>
+      <ellipse cx="226" cy="440" rx="150" ry="16" fill="#1b1608" opacity=".18"/>
+      <g transform="rotate(14 250 160)">
+        <rect x="236" y="18" width="20" height="360" rx="10" fill="url(#straw)"/>
+        <rect x="241" y="18" width="4" height="360" rx="2" fill="#fff6d6" opacity=".7"/>
+        <ellipse cx="246" cy="20" rx="10" ry="4" fill="#a8761a"/><ellipse cx="246" cy="20" rx="5" ry="2" fill="#5a3d08"/>
+      </g>
+      <g transform="rotate(-9 200 160)">
+        <rect x="186" y="40" width="20" height="340" rx="10" fill="url(#straw)"/>
+        <rect x="191" y="40" width="4" height="340" rx="2" fill="#fff6d6" opacity=".7"/>
+        <ellipse cx="196" cy="42" rx="10" ry="4" fill="#a8761a"/><ellipse cx="196" cy="42" rx="5" ry="2" fill="#5a3d08"/>
+      </g>
+      <g clip-path="url(#cup)">
+        <rect x="100" y="188" width="240" height="250" fill="url(#drink)"/>
+        <rect x="100" y="180" width="240" height="14" fill="#f04b93" opacity=".8"/>
+        <g fill="#ffffff" opacity=".42"><rect x="140" y="200" width="58" height="52" rx="10" transform="rotate(-12 169 226)"/><rect x="232" y="214" width="62" height="54" rx="10" transform="rotate(16 263 241)"/><rect x="176" y="268" width="56" height="50" rx="10" transform="rotate(6 204 293)"/></g>
+        <g transform="rotate(14 250 160)" opacity=".55"><rect x="236" y="190" width="20" height="230" rx="10" fill="#e9b73d"/></g>
+        <g transform="rotate(-9 200 160)" opacity=".55"><rect x="186" y="190" width="20" height="230" rx="10" fill="#e9b73d"/></g>
+      </g>
+      <path d="M108 150 L332 150 L306 418 Q304 432 290 432 L150 432 Q136 432 134 418 Z" fill="url(#glass)" stroke="#1b1608" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M128 176 L146 404" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+      <g transform="translate(318 150)">
+        <circle r="46" fill="#3f8f2b"/><circle r="39" fill="#c8e86a"/>
+        <g stroke="#f3fbd0" stroke-width="3" opacity=".9"><line x1="0" y1="-36" x2="0" y2="36"/><line x1="-36" y1="0" x2="36" y2="0"/><line x1="-25" y1="-25" x2="25" y2="25"/><line x1="-25" y1="25" x2="25" y2="-25"/></g>
+        <circle r="6" fill="#f3fbd0"/>
+      </g>
+      <g transform="translate(36 380) rotate(-8)">
+        <rect x="0" y="0" width="120" height="13" rx="6.5" fill="url(#straw)"/><rect x="4" y="15" width="120" height="13" rx="6.5" fill="url(#straw)"/><rect x="-2" y="30" width="120" height="13" rx="6.5" fill="url(#straw)"/>
+        <rect x="52" y="-4" width="16" height="50" rx="3" fill="var(--pink)"/>
+      </g>
+    </svg>
+  </div>
+</div></header>
+
+<section class="band why"><div class="wrap">
+  <h2>Por qué ahora</h2>
+  <div class="grid">
+    <div><span class="big">31<em>/32</em></span><p>estados ya restringen los plásticos de un solo uso, y los popotes están en la lista.</p><small>Fuente: CNDH, julio 2025.</small></div>
+    <div><span class="big">2</span><p>ingredientes: sémola de trigo duro y agua. Sin huevo, sin plástico, sin pegamento.</p></div>
+    <div><span class="big">7 mm</span><p>de diámetro, en 21 o 14 cm: el grosor de un popote normal, para aguas frescas, refrescos y cócteles.</p></div>
+  </div>
+</div></section>
+
+<section class="band prod" id="producto"><div class="wrap">
+  <div>
+    <h2>El producto</h2>
+    <p>Un tubo de pasta seca, hueco, como un bucatini largo. Se ve bien en el vaso, no cambia el sabor de la bebida y se tira con los restos de comida.</p>
+    <div class="sizes" aria-label="Dos tamaños">
+      <figure><svg width="26" height="168" viewBox="0 0 26 168" aria-hidden="true"><rect x="5" y="0" width="16" height="168" rx="8" fill="#e9b73d" stroke="var(--ink)" stroke-width="2"/></svg>21 cm<br><span class="hint">bebidas altas</span></figure>
+      <figure><svg width="26" height="112" viewBox="0 0 26 112" aria-hidden="true"><rect x="5" y="0" width="16" height="112" rx="8" fill="#e9b73d" stroke="var(--ink)" stroke-width="2"/></svg>14 cm<br><span class="hint">cócteles y vasos cortos</span></figure>
+    </div>
+  </div>
+  <div>
+    <table class="specs">
+      <tr><td>Ingredientes</td><td>Sémola de trigo duro y agua</td></tr>
+      <tr><td>Medidas</td><td>7 mm de diámetro, 21 cm o 14 cm de largo</td></tr>
+      <tr><td>Para qué bebidas</td><td>Frías: aguas frescas, refrescos, cócteles, smoothies</td></tr>
+      <tr><td>Con tu marca</td><td>Opcional: el nombre de tu negocio en el producto o el empaque. Te mostramos opciones al cotizar.</td></tr>
+      <tr><td>Cómo pides</td><td>Por pedido o con entrega recurrente (cada 2 semanas o cada mes)</td></tr>
+      <tr><td>Después de usarlo</td><td>Se composta como cualquier resto de comida</td></tr>
+    </table>
+    <div class="warn"><b>Contiene gluten.</b> No es apto para personas celiacas o con alergia al trigo. Recomendamos avisar a tus clientes en la carta o en la barra.</div>
+  </div>
+</div></section>
+
+<section class="band" id="como"><div class="wrap">
+  <h2>Cómo funciona</h2>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Arma tu pedido</h3><p>Elige tamaño, cantidad, frecuencia y si lo quieres con tu marca.</p></div>
+    <div class="step"><b>2</b><h3>Te mandamos tu cotización</h3><p>Precio según volumen y fecha de entrega para tu ciudad.</p></div>
+    <div class="step"><b>3</b><h3>Pagas por pedido y lo recibes</h3><p>Sin contratos. Si eliges entrega recurrente, te llega solo y puedes pausarlo.</p></div>
+  </div>
+</div></section>
+
+<section class="band order prod" id="pedido"><div class="wrap">
+  <form id="f" novalidate>
+    <h2>Arma tu pedido</h2>
+    <div class="row">
+      <div><label class="lab" for="biz">Nombre del negocio</label><input type="text" id="biz" autocomplete="organization" placeholder="Ej. Café La Esquina"></div>
+      <div><label class="lab" for="city">Ciudad</label><input type="text" id="city" autocomplete="address-level2" placeholder="Ej. Monterrey"></div>
+    </div>
+    <fieldset><legend>Tipo de negocio</legend><div class="opts" id="type"></div></fieldset>
+    <fieldset><legend>Tamaño</legend><div class="opts" id="size"></div></fieldset>
+    <fieldset>
+      <legend>Cantidad de popotes</legend>
+      <div class="opts" id="qty"></div>
+      <div class="calc"><label for="perday">¿No sabes cuántos? Bebidas al día:</label><input type="number" id="perday" min="0" inputmode="numeric" placeholder="120"><span id="calcOut" aria-live="polite"></span></div>
+    </fieldset>
+    <fieldset><legend>Frecuencia</legend><div class="opts" id="freq"></div></fieldset>
+    <fieldset><legend>¿Con el nombre de tu negocio?</legend><div class="opts" id="brand"></div><p class="hint">Los popotes con marca cuestan más y piden un volumen mínimo. Te lo decimos al cotizar.</p></fieldset>
+    <div><label class="lab" for="who">Tu nombre</label><input type="text" id="who" autocomplete="name" placeholder="Ej. Ana"></div>
+  </form>
+  <aside class="summary" aria-labelledby="sumT">
+    <h3 id="sumT">Tu pedido</h3>
+    <label class="hint" for="msg" style="color:inherit;opacity:.8">Este es el mensaje que nos mandas. Puedes editarlo.</label>
+    <textarea id="msg"></textarea>
+    <div class="btns" id="btns"></div>
+    <p class="note" id="note" aria-live="polite"></p>
+    <p class="contact" id="contact"></p>
+  </aside>
+</div></section>
+
+<section class="band faq"><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Se deshace en la bebida?</summary><p>No como el papel. Aguanta más que el papel en bebidas frías. Con mucho tiempo en el líquido se ablanda poco a poco, igual que cualquier pasta.</p></details>
+  <details><summary>¿Sirve para bebidas calientes?</summary><p>No lo recomendamos. Está pensado para bebidas frías.</p></details>
+  <details><summary>¿Sabe a pasta?</summary><p>No cambia el sabor de la bebida. Es pasta cruda y seca, sin sal ni aceite.</p></details>
+  <details><summary>¿Cómo lo guardo?</summary><p>En un lugar seco y cerrado, como cualquier pasta seca.</p></details>
+  <details><summary>¿Tiene gluten?</summary><p>Sí. Está hecho de trigo, así que no es apto para personas celiacas o con alergia al trigo.</p></details>
+  <details><summary>¿Hay pedido mínimo?</summary><p>Depende de si lo quieres con tu marca o sin ella. Te lo confirmamos en la cotización.</p></details>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <span><b>Popotes de pasta</b> · Hecho en México</span>
+  <span>Para restaurantes, bares, cafés y hoteles</span>
+</div></footer>
+
+<script>
+{
+  // Canal de pedidos: se llena cuando Joaquín lo confirme.
+  const CONTACT = { whatsapp: "", email: "joaquinalvarezme@gmail.com" };
+
+  const groups = {
+    type: ["Restaurante", "Bar", "Café", "Hotel", "Otro"],
+    size: ["21 cm", "14 cm", "Ambos"],
+    qty: ["1,000", "5,000", "10,000", "25,000", "Más de 25,000"],
+    freq: ["Solo esta vez", "Cada 2 semanas", "Cada mes"],
+    brand: ["Sin marca", "Con mi marca"]
+  };
+  const defaults = { type: "Restaurante", size: "21 cm", qty: "5,000", freq: "Cada mes", brand: "Sin marca" };
+  const $ = (i) => document.getElementById(i);
+
+  for (const [g, list] of Object.entries(groups)) {
+    $(g).innerHTML = list.map((v, i) =>
+      `<label class="opt"><input type="radio" name="${g}" id="${g}-${i}" value="${v}"${v === defaults[g] ? " checked" : ""}>${v}</label>`
+    ).join("");
+  }
+
+  const val = (g) => document.querySelector(`input[name="${g}"]:checked`)?.value || "";
+  const fmt = (n) => n.toLocaleString("es-MX");
+
+  function compose() {
+    const biz = $("biz").value.trim(), city = $("city").value.trim(), who = $("who").value.trim();
+    const lines = [
+      "Hola, quiero cotizar popotes de pasta.",
+      "",
+      `Negocio: ${biz || "(nombre)"} (${val("type")})`,
+      `Ciudad: ${city || "(ciudad)"}`,
+      `Tamaño: ${val("size")}`,
+      `Cantidad: ${val("qty")} popotes`,
+      `Frecuencia: ${val("freq")}`,
+      `Marca: ${val("brand")}`,
+      "",
+      who ? `Soy ${who}.` : ""
+    ];
+    $("msg").value = lines.join("\n").trim();
+  }
+
+  function calc() {
+    const d = parseInt($("perday").value, 10);
+    if (!d || d < 1) { $("calcOut").textContent = ""; return; }
+    const month = d * 30, two = d * 15;
+    $("calcOut").textContent = `≈ ${fmt(month)} al mes, ${fmt(two)} cada 2 semanas.`;
+  }
+
+  function renderButtons() {
+    const b = [];
+    if (CONTACT.whatsapp) b.push(`<a class="btn pink" id="wa" target="_blank" rel="noopener" href="#">Enviar por WhatsApp</a>`);
+    if (CONTACT.email) b.push(`<a class="btn" id="em" href="#">Enviar por correo</a>`);
+    b.push(`<button type="button" class="btn${b.length ? "" : " pink"}" id="copy">Copiar pedido</button>`);
+    if (CONTACT.email) b.push(`<span class="hint" style="color:inherit;opacity:.8">Si el botón no abre tu correo, copia el pedido y mándalo a la dirección de abajo.</span>`);
+    $("btns").innerHTML = b.join("");
+    const c = [];
+    if (CONTACT.whatsapp) c.push(`WhatsApp: ${CONTACT.whatsapp}`);
+    if (CONTACT.email) c.push(`Correo: ${CONTACT.email}`);
+    $("contact").textContent = c.length ? c.join(" · ") : "Canal de pedidos por definir.";
+  }
+
+  function updateLinks() {
+    const t = encodeURIComponent($("msg").value);
+    const wa = $("wa"), em = $("em");
+    if (wa) wa.href = `https://wa.me/${CONTACT.whatsapp.replace(/\D/g, "")}?text=${t}`;
+    if (em) em.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent("Pedido de popotes de pasta")}&body=${t}`;
+  }
+
+  renderButtons();
+  compose(); updateLinks();
+
+  $("f").addEventListener("input", () => { compose(); updateLinks(); });
+  $("f").addEventListener("change", () => { compose(); updateLinks(); });
+  $("f").addEventListener("submit", (e) => e.preventDefault());
+  $("perday").addEventListener("input", calc);
+  $("msg").addEventListener("input", updateLinks);
+  $("copy").addEventListener("click", () => {
+    const t = $("msg").value;
+    navigator.clipboard.writeText(t)
+      .then(() => { $("note").textContent = "Pedido copiado. Pégalo en un mensaje para enviarlo."; })
+      .catch(() => { $("msg").select(); $("note").textContent = "Selecciona el texto y cópialo a mano."; });
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
