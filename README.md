@@ -1,7 +1,7 @@
 # Pastraw
 The unique and only Mexican Pasta Straw (goofy description)
 
-Página de pedidos de popotes de pasta para negocios en México (restaurantes, bares, cafés y hoteles).
+Página de pedidos de popotes comestibles (arroz y almidón de maíz) para negocios en México (restaurantes, bares, cafés y hoteles).
 
 - `index.html`: la página completa, en un solo archivo (HTML, CSS y JavaScript).
 - El negocio arma su pedido (tamaño, cantidad, frecuencia y si lo quiere con su marca) y un botón abre su correo con el pedido escrito.
